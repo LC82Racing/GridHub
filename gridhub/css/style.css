@@ -1,0 +1,113 @@
+body {
+    background-color: #333;
+    color: #fff;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #c00;
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+main {
+    padding: 1rem;
+}
+
+.mods-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.card {
+    background-color: #444;
+    border: 1px solid #555;
+    padding: 1rem;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+    padding: 1rem 0;
+}
+
+.button {
+    display: inline-block;
+    background-color: #c00;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.media-item {
+    background-color: #444;
+    border: 1px solid #555;
+    padding: 1rem;
+    text-align: center;
+}
+
+.media-item img {
+    width: 100%;
+    height: auto;
+}
+
+.leagues-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.leagues-table th, .leagues-table td {
+    border: 1px solid #555;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.leagues-table thead {
+    background-color: #c00;
+}
+
+.leagues-table th {
+    color: #fff;
+}
+
+.community-links {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.social-link {
+    display: inline-block;
+    background-color: #c00;
+    color: #fff;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
